@@ -1,6 +1,6 @@
 # Mydex-agent · Windows / Linux / macOS
 
-版本：0.1.9 · 2026-11-18
+Windows x64 0.1.12 · Linux / macOS 0.1.9
 
 推荐将下面同一段指令发给电脑上的 Agent。它会识别系统与 CPU，下载相应版本。
 

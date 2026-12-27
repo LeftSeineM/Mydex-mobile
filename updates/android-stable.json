@@ -1,13 +1,11 @@
 {
-  "version": "0.2.22",
-  "versionCode": 28,
-  "size": 51713558,
-  "sha256": "c110f1ecb87e56dc894fc40b205d884f725ad7005f27a0129bc054fef8b554cc",
-  "url": "https://app.leftseinem.dpdns.org/downloads/Mydex-0.2.22-light.apk",
+  "version": "0.4.3",
+  "versionCode": 58,
+  "url": "https://app.leftseinem.dpdns.org/downloads/Mydex-0.4.3.apk",
+  "size": 100503050,
+  "sha256": "46174dcc359057b722fb4547c019e3646182fd159ef16c80cfbcd9cbde32ad56",
   "notes": [
-    "统一从 Mydex 发布站检查更新，无需电脑在线或先升级电脑",
-    "增加断点续传及安装包身份校验",
-    "保留本机已启用的私测入口，普通用户默认隐藏",
-    "增加 Codex 额外余额显示，需电脑端0.4.26"
+    "打开项目图片，按对话中的位置逐张查看。",
+    "优化审批回执和长对话加载，图片与审批功能建议搭配 Windows Agent 0.1.12。"
   ]
 }
