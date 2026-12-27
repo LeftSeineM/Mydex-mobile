@@ -4,7 +4,7 @@ Windows x64 0.1.12 · Linux / macOS 0.1.9
 
 推荐将下面同一段指令发给电脑上的 Agent。它会识别系统与 CPU，下载相应版本。
 
-> 请阅读 https://app.leftseinem.com/agent-guide.html ，根据本机系统和 CPU 架构，从 https://app.leftseinem.com/agent/latest.json 选择并下载匹配的最新版 Mydex-agent，校验后解压并阅读 desktop/headless/skill/SKILL.md。安装到【自选地址，Windows 不推荐 C 盘】，保留已有配置。接入当前工具的 MCP，启用后台自启，不弹命令行、不建桌面快捷方式。优先官方或已有接口，不修改 Coding 工具；先问我用应用版还是网页版，再打开配对二维码，验证实际连接后再报成功。
+> 请阅读 https://app.leftseinem.com/agent-guide.html ，检查本机系统、CPU 架构、运行环境和已安装的编程工具。从 https://app.leftseinem.com/agent/latest.json 下载并验签匹配的 Mydex-agent 安装包，解压后阅读 desktop/headless/skill/SKILL.md。安装到我选的位置（Windows 优先非 C 盘），保留已有配置，接入当前工具的 MCP，启用后台自启，不弹命令行、不建桌面快捷方式。检查本机工具和原会话能否接入；遇到不兼容的地方，优先用官方接口或现有插件完成适配，改配置前先备份。需要授权时问我。问我用安卓应用还是手机网页版，打开对应的配对码。实际验证连接和可用功能，列出仍不支持的项目，不泄露密钥。
 
 [按系统下载与完整教程](https://app.leftseinem.com/agent-guide.html) · [固定签名版本索引](https://app.leftseinem.com/agent/latest.json)
 
